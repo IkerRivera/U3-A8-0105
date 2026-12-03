@@ -35,5 +35,5 @@
 # imagen recorte padding 2 
 ![alt text](image-11.png)
 
-# archivo generado resultados 
-![alt text](image-12.png)
+# prints 
+![alt text](image-13.png)

@@ -2,7 +2,7 @@
 import cv2
 import numpy as np
 import math
-
+print("Iker Montoya NC 0105")
 # ==========================================
 # 1. CARGA DE IMÁGENES Y LOS 3 CANALES (BGR)
 # ==========================================
@@ -117,3 +117,5 @@ else:
 
     cv2.waitKey(0)
     cv2.destroyAllWindows()
+
+    print("Iker Montoya NC 0105")

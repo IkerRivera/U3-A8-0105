@@ -32,8 +32,5 @@
 # imagen recorte cuadro padding 1 
 ![alt text](image-10.png)
 
-# imagen recorte padding 2 
-![alt text](image-11.png)
-
 # prints 
 ![alt text](image-13.png)
